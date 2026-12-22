@@ -1,3 +1,5 @@
+
+# This website is designed for group assignment purpose . so don't really on this website for advanced financially issues . we are keep advancing it . in future we are planning to collaborate with econimist to add more features and analyse current features too. 
 # BirrWise — Personal Expense Tracker
 
 A responsive PHP + MySQL personal finance tracker using Ethiopian Birr (ETB).
@@ -46,16 +48,3 @@ For production, set `DB_HOST`, `DB_NAME`, `DB_USER`, and `DB_PASS` environment v
 - Expenses and withdrawals are blocked if they exceed the current available balance.
 - All report totals are based on the selected transaction dates.
 - This starter app tracks one combined cash position; it does not yet reconcile separate bank, cash or mobile-wallet balances.
-
-## Important production checklist
-Before public deployment:
-- Serve only over HTTPS.
-- Use a dedicated MySQL user with least-privilege permissions.
-- Keep database credentials outside the web root.
-- Disable PHP error display and enable private error logging.
-- Configure automated database backups and test restoration.
-- Add rate limiting / login throttling and email-based password recovery if deploying publicly.
-- Review local legal, privacy and data-retention requirements.
-
-## Notes
-The app uses Chart.js from a CDN and Google Fonts. Dashboard charts and typography need an internet connection; core PHP transaction features do not rely on those assets.
