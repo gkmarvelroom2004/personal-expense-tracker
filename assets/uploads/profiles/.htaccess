@@ -1,0 +1,8 @@
+# Keep uploaded profile images publicly readable, but never executable.
+Options -Indexes
+<FilesMatch "\.(php|phtml|php[0-9]?|phar|cgi|pl|py|sh)$">
+    Require all denied
+</FilesMatch>
+<Files ".htaccess">
+    Require all denied
+</Files>
